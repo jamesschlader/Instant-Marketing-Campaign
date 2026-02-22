@@ -11,7 +11,7 @@
     "@babel/runtime": "^7.3.4",
     "faker": "^4.1.0",
     "fs": "0.0.1-security",
-    "meteor-node-stubs": "^0.4.1"
+    "meteor-node-stubs": "^1.2.26"
   },
   "meteor": {
     "mainModule": {
